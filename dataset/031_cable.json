@@ -1,0 +1,20 @@
+{
+  "product_id": "031",
+  "name": "USB Cable",
+  "category": "accessories",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/031",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "031"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 031 is USB Cable. It belongs to the accessories category. To obtain its current price, currency, and availability, call the product API with GET /products/031. The required path parameter is product_id=031. Do not state dynamic attributes without querying the product API first."
+}

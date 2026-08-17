@@ -1,0 +1,20 @@
+{
+  "product_id": "052",
+  "name": "Video Doorbell",
+  "category": "smart-home",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/052",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "052"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 052 is Video Doorbell. It belongs to the smart-home category. To obtain its current price, currency, and availability, call the product API with GET /products/052. The required path parameter is product_id=052. Do not state dynamic attributes without querying the product API first."
+}

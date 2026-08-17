@@ -1,0 +1,20 @@
+{
+  "product_id": "045",
+  "name": "Camera Tripod",
+  "category": "cameras",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/045",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "045"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 045 is Camera Tripod. It belongs to the cameras category. To obtain its current price, currency, and availability, call the product API with GET /products/045. The required path parameter is product_id=045. Do not state dynamic attributes without querying the product API first."
+}

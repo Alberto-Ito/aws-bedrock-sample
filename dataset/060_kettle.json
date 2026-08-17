@@ -1,0 +1,20 @@
+{
+  "product_id": "060",
+  "name": "Electric Kettle",
+  "category": "home",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/060",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "060"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 060 is Electric Kettle. It belongs to the home category. To obtain its current price, currency, and availability, call the product API with GET /products/060. The required path parameter is product_id=060. Do not state dynamic attributes without querying the product API first."
+}

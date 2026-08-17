@@ -1,0 +1,20 @@
+{
+  "product_id": "079",
+  "name": "Digital Radio",
+  "category": "audio",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/079",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "079"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 079 is Digital Radio. It belongs to the audio category. To obtain its current price, currency, and availability, call the product API with GET /products/079. The required path parameter is product_id=079. Do not state dynamic attributes without querying the product API first."
+}

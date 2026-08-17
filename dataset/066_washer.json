@@ -1,0 +1,20 @@
+{
+  "product_id": "066",
+  "name": "Smart Washer",
+  "category": "home",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/066",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "066"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 066 is Smart Washer. It belongs to the home category. To obtain its current price, currency, and availability, call the product API with GET /products/066. The required path parameter is product_id=066. Do not state dynamic attributes without querying the product API first."
+}

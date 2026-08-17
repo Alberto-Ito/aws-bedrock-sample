@@ -1,0 +1,20 @@
+{
+  "product_id": "065",
+  "name": "Mini Fridge",
+  "category": "home",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/065",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "065"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 065 is Mini Fridge. It belongs to the home category. To obtain its current price, currency, and availability, call the product API with GET /products/065. The required path parameter is product_id=065. Do not state dynamic attributes without querying the product API first."
+}

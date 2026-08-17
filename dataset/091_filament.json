@@ -1,0 +1,20 @@
+{
+  "product_id": "091",
+  "name": "PLA Filament",
+  "category": "tools",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/091",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "091"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 091 is PLA Filament. It belongs to the tools category. To obtain its current price, currency, and availability, call the product API with GET /products/091. The required path parameter is product_id=091. Do not state dynamic attributes without querying the product API first."
+}

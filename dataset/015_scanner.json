@@ -1,0 +1,20 @@
+{
+  "product_id": "015",
+  "name": "Document Scanner",
+  "category": "office",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/015",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "015"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 015 is Document Scanner. It belongs to the office category. To obtain its current price, currency, and availability, call the product API with GET /products/015. The required path parameter is product_id=015. Do not state dynamic attributes without querying the product API first."
+}

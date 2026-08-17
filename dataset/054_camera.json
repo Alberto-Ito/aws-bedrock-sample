@@ -1,0 +1,20 @@
+{
+  "product_id": "054",
+  "name": "Security Camera",
+  "category": "smart-home",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/054",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "054"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 054 is Security Camera. It belongs to the smart-home category. To obtain its current price, currency, and availability, call the product API with GET /products/054. The required path parameter is product_id=054. Do not state dynamic attributes without querying the product API first."
+}

@@ -1,0 +1,20 @@
+{
+  "product_id": "033",
+  "name": "USB Hub",
+  "category": "accessories",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/033",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "033"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 033 is USB Hub. It belongs to the accessories category. To obtain its current price, currency, and availability, call the product API with GET /products/033. The required path parameter is product_id=033. Do not state dynamic attributes without querying the product API first."
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "abc-123-overview",
+    "source": "docs/products/ABC-123.md",
+    "text": "Product ABC-123 is the Mechanical Keyboard. To look up live price and availability, call the product API with GET /products/ABC-123. Required path parameter: product_id=ABC-123. No query parameters are required."
+  },
+  {
+    "id": "abc-123-api",
+    "source": "docs/api/products.md",
+    "text": "Product API documentation: endpoint template GET /products/{product_id}. Allowed product IDs include ABC-123 and XYZ-999. Method must be GET. Never invent product IDs. Use get_api_params then query_api to fetch current price and availability for ABC-123."
+  },
+  {
+    "id": "xyz-999-overview",
+    "source": "docs/products/XYZ-999.md",
+    "text": "Product XYZ-999 is the Wireless Mouse. To look up live price and availability, call the product API with GET /products/XYZ-999. Required path parameter: product_id=XYZ-999. No query parameters are required."
+  },
+  {
+    "id": "xyz-999-api",
+    "source": "docs/api/products.md",
+    "text": "For XYZ-999, use endpoint GET /products/XYZ-999 after validating parameters with get_api_params. The API returns name, price, currency, and available. Do not invent pricing data; always query the API."
+  },
+  {
+    "id": "general-policy",
+    "source": "docs/policy/data-usage.md",
+    "text": "When answering product questions, search knowledge first, obtain API parameters, query the product API for dynamic data, then validate the answer. If a product ID is unknown or invalid, state that information is unavailable."
+  }
+]

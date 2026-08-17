@@ -1,0 +1,20 @@
+{
+  "product_id": "034",
+  "name": "HDMI Adapter",
+  "category": "accessories",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/034",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "034"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 034 is HDMI Adapter. It belongs to the accessories category. To obtain its current price, currency, and availability, call the product API with GET /products/034. The required path parameter is product_id=034. Do not state dynamic attributes without querying the product API first."
+}

@@ -1,0 +1,20 @@
+{
+  "product_id": "016",
+  "name": "WiFi Router",
+  "category": "networking",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/016",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "016"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 016 is WiFi Router. It belongs to the networking category. To obtain its current price, currency, and availability, call the product API with GET /products/016. The required path parameter is product_id=016. Do not state dynamic attributes without querying the product API first."
+}

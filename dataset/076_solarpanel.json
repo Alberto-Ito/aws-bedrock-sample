@@ -1,0 +1,20 @@
+{
+  "product_id": "076",
+  "name": "Solar Panel",
+  "category": "power",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/076",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "076"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 076 is Solar Panel. It belongs to the power category. To obtain its current price, currency, and availability, call the product API with GET /products/076. The required path parameter is product_id=076. Do not state dynamic attributes without querying the product API first."
+}

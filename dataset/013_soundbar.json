@@ -1,0 +1,20 @@
+{
+  "product_id": "013",
+  "name": "TV Soundbar",
+  "category": "audio",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/013",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "013"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 013 is TV Soundbar. It belongs to the audio category. To obtain its current price, currency, and availability, call the product API with GET /products/013. The required path parameter is product_id=013. Do not state dynamic attributes without querying the product API first."
+}

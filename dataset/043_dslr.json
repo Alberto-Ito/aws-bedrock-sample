@@ -1,0 +1,20 @@
+{
+  "product_id": "043",
+  "name": "DSLR Camera",
+  "category": "cameras",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/043",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "043"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 043 is DSLR Camera. It belongs to the cameras category. To obtain its current price, currency, and availability, call the product API with GET /products/043. The required path parameter is product_id=043. Do not state dynamic attributes without querying the product API first."
+}

@@ -1,0 +1,20 @@
+{
+  "product_id": "080",
+  "name": "Audio Amplifier",
+  "category": "audio",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/080",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "080"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 080 is Audio Amplifier. It belongs to the audio category. To obtain its current price, currency, and availability, call the product API with GET /products/080. The required path parameter is product_id=080. Do not state dynamic attributes without querying the product API first."
+}

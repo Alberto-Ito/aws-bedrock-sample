@@ -1,0 +1,20 @@
+{
+  "product_id": "072",
+  "name": "Paper Shredder",
+  "category": "office",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/072",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "072"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 072 is Paper Shredder. It belongs to the office category. To obtain its current price, currency, and availability, call the product API with GET /products/072. The required path parameter is product_id=072. Do not state dynamic attributes without querying the product API first."
+}

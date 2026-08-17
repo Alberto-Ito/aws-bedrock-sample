@@ -1,0 +1,20 @@
+{
+  "product_id": "084",
+  "name": "Security Keypad",
+  "category": "security",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/084",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "084"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 084 is Security Keypad. It belongs to the security category. To obtain its current price, currency, and availability, call the product API with GET /products/084. The required path parameter is product_id=084. Do not state dynamic attributes without querying the product API first."
+}

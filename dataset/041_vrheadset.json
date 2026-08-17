@@ -1,0 +1,20 @@
+{
+  "product_id": "041",
+  "name": "VR Headset",
+  "category": "gaming",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/041",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "041"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 041 is VR Headset. It belongs to the gaming category. To obtain its current price, currency, and availability, call the product API with GET /products/041. The required path parameter is product_id=041. Do not state dynamic attributes without querying the product API first."
+}

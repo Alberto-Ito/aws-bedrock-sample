@@ -1,0 +1,20 @@
+{
+  "product_id": "078",
+  "name": "Vinyl Turntable",
+  "category": "audio",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/078",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "078"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 078 is Vinyl Turntable. It belongs to the audio category. To obtain its current price, currency, and availability, call the product API with GET /products/078. The required path parameter is product_id=078. Do not state dynamic attributes without querying the product API first."
+}

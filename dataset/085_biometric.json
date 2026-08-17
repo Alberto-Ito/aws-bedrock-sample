@@ -1,0 +1,20 @@
+{
+  "product_id": "085",
+  "name": "Biometric Reader",
+  "category": "security",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/085",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "085"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 085 is Biometric Reader. It belongs to the security category. To obtain its current price, currency, and availability, call the product API with GET /products/085. The required path parameter is product_id=085. Do not state dynamic attributes without querying the product API first."
+}

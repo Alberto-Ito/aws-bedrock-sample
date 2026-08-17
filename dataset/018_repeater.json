@@ -1,0 +1,20 @@
+{
+  "product_id": "018",
+  "name": "WiFi Repeater",
+  "category": "networking",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/018",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "018"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 018 is WiFi Repeater. It belongs to the networking category. To obtain its current price, currency, and availability, call the product API with GET /products/018. The required path parameter is product_id=018. Do not state dynamic attributes without querying the product API first."
+}

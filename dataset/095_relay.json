@@ -1,0 +1,20 @@
+{
+  "product_id": "095",
+  "name": "Relay Module",
+  "category": "components",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/095",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "095"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 095 is Relay Module. It belongs to the components category. To obtain its current price, currency, and availability, call the product API with GET /products/095. The required path parameter is product_id=095. Do not state dynamic attributes without querying the product API first."
+}

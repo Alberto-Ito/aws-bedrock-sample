@@ -1,0 +1,20 @@
+{
+  "product_id": "039",
+  "name": "Game Controller",
+  "category": "gaming",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/039",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "039"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 039 is Game Controller. It belongs to the gaming category. To obtain its current price, currency, and availability, call the product API with GET /products/039. The required path parameter is product_id=039. Do not state dynamic attributes without querying the product API first."
+}

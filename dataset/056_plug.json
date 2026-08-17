@@ -1,0 +1,20 @@
+{
+  "product_id": "056",
+  "name": "Smart Plug",
+  "category": "smart-home",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/056",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "056"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 056 is Smart Plug. It belongs to the smart-home category. To obtain its current price, currency, and availability, call the product API with GET /products/056. The required path parameter is product_id=056. Do not state dynamic attributes without querying the product API first."
+}

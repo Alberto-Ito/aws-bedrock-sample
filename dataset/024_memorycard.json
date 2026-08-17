@@ -1,0 +1,20 @@
+{
+  "product_id": "024",
+  "name": "Memory Card",
+  "category": "storage",
+  "status": "active",
+  "product_api": {
+    "endpoint": "/products/024",
+    "method": "GET",
+    "required_path_parameters": {
+      "product_id": "024"
+    },
+    "query_parameters": []
+  },
+  "dynamic_attributes": [
+    "price",
+    "currency",
+    "availability"
+  ],
+  "knowledge_base_text": "Product 024 is Memory Card. It belongs to the storage category. To obtain its current price, currency, and availability, call the product API with GET /products/024. The required path parameter is product_id=024. Do not state dynamic attributes without querying the product API first."
+}
